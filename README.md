@@ -6,6 +6,20 @@ Built in Python with an allocation-free scalar coupled RK4 physics engine, a 7-s
 
 ---
 
+## Live Simulation Demo
+
+### Full 3D Mission Cockpit & Real-Time Telemetry
+Live 60 FPS PyQt6 cockpit capturing launch, midcourse guidance, **25 km Radar → IR-Only handover**, real-time `pyqtgraph` telemetry plots, and terminal physical contact (`MIN SEP: 3.000 m @ 11.49 km`):
+
+![Full 3D Mission Cockpit & Real-Time Telemetry](assets/demo_mission_cockpit.gif)
+
+### 25 km Radar → IR-Only Handover & `512 × 480` Seeker Terminal Lock
+Close-up of the 3D orbital viewport and live `512 × 480` (`155 µrad` IFOV, `4.55° × 4.26°` FOV) MWIR focal-plane array during autonomous gimbal + FPA pixel-centroid terminal homing through impact:
+
+![25 km Radar-to-IR Handover & 512x480 Seeker Lock](assets/demo_ir_seeker_terminal.gif)
+
+---
+
 ## Key Features
 
 ### 1. Guidance, Navigation & Control (GNC)
