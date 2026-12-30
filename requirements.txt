@@ -1,0 +1,14 @@
+# AsteroidHunter — Runtime & GUI Dependencies
+# Requires: Python >= 3.10
+# Install:  pip install -r requirements.txt
+
+# Core numerical computing & physics/GNC solvers
+numpy>=1.26.0
+scipy>=1.11.0
+
+# Interactive real-time GUI, 3D orbital mission viewport & 60 FPS telemetry plots
+PyQt6>=6.5.0
+pyqtgraph>=0.13.3
+
+# Offline / exported publication-quality figures
+matplotlib>=3.8.0
